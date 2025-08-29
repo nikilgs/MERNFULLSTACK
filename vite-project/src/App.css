@@ -1,0 +1,89 @@
+/* App.css - Pastel Theme with Pink Buttons */
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Pacifico&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #d1cac9; /* soft pastel pink background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+form {
+  background-color: #e0d2cc; /* lighter pastel form background */
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  width: 320px;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Pacifico', cursive; /* unique stylish heading */
+  margin-bottom: 25px;
+  color: #d81b60; /* deep pink text */
+  font-size: 28px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 12px 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #f8bbd0;
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #fff0f5; /* very light pink */
+}
+
+input:focus {
+  border-color: #f06292;
+  outline: none;
+  box-shadow: 0 0 5px rgba(240, 98, 146, 0.5);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #f48fb1; /* pastel pink button */
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Quicksand', sans-serif;
+}
+
+button:hover {
+  background-color: #f06292; /* darker pink on hover */
+}
+
+p {
+  font-size: 14px;
+  color: #ad1457;
+  font-weight: 600;
+}
+
+a {
+  color: #f06292;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+div {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #d81b60; /* error message in pink */
+  font-size: 14px;
+}
